@@ -1,35 +1,58 @@
-# Hello there 🌻
+<img src="assets/banner.svg" alt="BannerPersoDfromCtoA" width="100%">
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=42%20Paris%20Student;Cybersecurity%20%26%20AI;C%20%C2%B7%20Python%20%C2%B7%20Lua" alt="Typing SVG" />
-  </a>
-</p>
+<div align="center">
 
-## 42 Progression
+<br>
 
-```text
- Libft ──────► ft_printf ──────► get_next_line ──────► Born2beroot ──────► ...
- [done]          [done]             [next]               [next]
-```
+**42 Paris student** · heading towards **cybersecurity**
 
-## Projects
+<br>
 
-| Project | What it is | Status |
-|---|---|---|
-| [Libft](https://github.com/Kamisztal/Libft) | My own C library, recoded from scratch at 42 | ![completed](https://img.shields.io/badge/completed-A8C8F0?style=flat-square) |
-| [ft_printf](https://github.com/Kamisztal/ft_printf) | My own `printf` | ![completed](https://img.shields.io/badge/completed-A8C8F0?style=flat-square) |
-| [Connect-4](https://github.com/Kamisztal/Connect-4) | Connect Four game | ![in progress](https://img.shields.io/badge/in%20progress-D6E0F0?style=flat-square) |
-| [ft_snake](https://github.com/SplatchAFK/ft_snake) | Snake game in C | ![in progress](https://img.shields.io/badge/in%20progress-D6E0F0?style=flat-square) |
+<img src="https://skillicons.dev/icons?i=c,python,lua,linux,bash,vim,git&theme=dark" alt="C, Python, Lua, Linux, Bash, Vim, Git">
 
-## Contact
+</div>
 
-<p align="center">
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kamisztal)
+## 🦖 42 Progression
+
+<div align="center">
+
+![Libft](https://img.shields.io/badge/Libft-✓-4ade80?style=for-the-badge&labelColor=1e1b3a)
+&nbsp;➜&nbsp;
+![ft_printf](https://img.shields.io/badge/ft__printf-✓-4ade80?style=for-the-badge&labelColor=1e1b3a)
+&nbsp;➜&nbsp;
+![get_next_line](https://img.shields.io/badge/get__next__line-✓-4ade80?style=for-the-badge&labelColor=1e1b3a)
+&nbsp;➜&nbsp;
+![Born2beroot](https://img.shields.io/badge/Born2beroot-next-a78bfa?style=for-the-badge&labelColor=1e1b3a)
+&nbsp;➜&nbsp;
+![Piscine Python](https://img.shields.io/badge/Piscine_Python-soon-475569?style=for-the-badge&labelColor=1e1b3a)
+
+</div>
+
+<br>
+
+## Side
+
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3725319521">
+  <img src="https://img.shields.io/badge/Prop_Hunt_RUSH-Steam_Workshop-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Prop Hunt RUSH on the Steam Workshop">
+</a>
+
+A rebuilt fork of *Prop Hunters – Ultimate Edition* for Garry's Mod, written in **Lua**: new abilities for both teams, a fully redesigned interface, and 30+ bug fixes, including a security flaw. Published as **Gribouillage**.
+
+<br>
+
+## 📫 Contact
+
+<div align="center">
+
+[![42 Paris](https://img.shields.io/badge/42_Paris-000000?style=for-the-badge&logo=42&logoColor=white)](https://intra.42.tech/student/home)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kamil.mstl)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patrick.misztalf2@gmail.com)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/gribouillagee)
-</p>
 
----
+<br>
+
+<sub>🌻 From Kamisztal with love</sub>
+
+</div>
